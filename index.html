@@ -55,6 +55,10 @@ nav.top .steps a:hover{background:var(--soft)}
 /* intake and owner contract (Edward, 22 dec 2026) */
 .pgin input[type=email],.pgin input[type=time]{font:15px "Noto Sans",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px;padding:5px 9px;min-height:36px;width:100%}.pgin input[type=date]{min-height:36px;padding:5px 9px;font-size:15px}.ikcol{display:grid;gap:14px;align-content:start}
 .ikstack{display:grid;gap:14px}.ikflow{column-count:2;column-gap:32px}.ikflow>.pgrow,.ikflow>.pgnote{break-inside:avoid}.ikflow .ikgps{width:100%}.ikct{margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}@media(max-width:860px){.ikflow{column-count:1}}
+.pgduo select.ikcountry{min-width:0;width:100%}
+.types2{margin-top:18px}.types2 .pgpanel h3{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.ik2unit{font:400 13px "Noto Sans",sans-serif;color:var(--muted)}
+.ik2all{padding-bottom:4px}.ik2allin{display:flex;align-items:center;gap:10px}.ik2allin .pgin{flex:0 0 120px}.ik2list{columns:2;column-gap:32px;margin-top:6px}.ik2list>.pgrow{break-inside:avoid}
+.ik2p1{display:block;color:var(--muted);font-weight:400;white-space:nowrap;margin-top:1px}@media(max-width:860px){.ik2list{columns:1}}
 .ikcols{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}@media(max-width:860px){.ikcols{grid-template-columns:1fr}}.ikcount{display:block;text-align:right;font-variant-numeric:tabular-nums}.ikcount.over{color:#b3261e;font-weight:600}.ik2price{display:flex;align-items:center;gap:10px;width:100%}.ik2price .pgin{flex:1 1 auto}.ik2pct{flex:0 0 64px;text-align:right;font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px}.ikh4{margin:4px 0 8px;font-size:14px}.ikro{font-weight:400!important;background:var(--bg,#f4f6f6)!important;color:var(--ink);cursor:default}.ikstreet{grid-template-columns:1fr 96px!important}.ikct{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}.ikphone{display:flex;align-items:center;gap:14px;width:100%}.ikphone .pgin{flex:1 1 auto}.ikphone .pgchk{white-space:nowrap;margin:0}.ikgps{display:flex;gap:8px;width:100%}.ikgps .pgin{flex:1 1 auto}.ikgpsres{display:grid;gap:4px;margin-top:6px}.ikgpsres button{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:6px;padding:6px 10px;cursor:pointer;font:13px 'Noto Sans',sans-serif;color:var(--ink)}.ikgpsres button:hover{border-color:var(--teal)}.ikgpsres small{display:block;color:var(--muted)}.ikgpslinks{display:block;font-size:12.5px;margin-top:4px}#s-kosten textarea,#s-eigenaar textarea{width:100%;font:15px 'Noto Sans',sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px;padding:6px 9px;resize:vertical}.iktable td:first-child select{display:block;margin-top:4px;font-weight:400}
 .ikreq{color:var(--teald);font-style:normal;font-weight:800}.iklangs{display:flex;flex-wrap:wrap;gap:6px 14px}.pgpanel.ikwide{grid-column:1/-1}.iktablewrap{overflow-x:auto}.iktable{border-collapse:collapse;width:100%;font-size:14px}.iktable th{font-size:12.5px;color:var(--muted);text-align:left;font-weight:600;padding:4px 6px;white-space:nowrap}.iktable td{padding:4px 6px;border-top:1px solid var(--line);vertical-align:middle}.iktable td:first-child{font-weight:600;white-space:nowrap}.iktable .ctr{text-align:center}.iktable input[type=checkbox]{width:18px;height:18px;accent-color:var(--teald)}.iktable select{min-width:74px}.iktable .pgin{min-width:110px}.ikmark{display:flex;align-items:center;gap:4px;font-size:11.5px;font-weight:400;color:var(--muted);white-space:nowrap;margin-top:1px}.ikmark.own{color:var(--pink,#e01a4f);font-weight:700}.ikundo{border:1px solid var(--line);background:var(--card);color:inherit;border-radius:5px;padding:0 5px;cursor:pointer;font-size:12px;line-height:18px}#prog [data-pk].ikovr{box-shadow:inset 3px 0 0 var(--pink,#e01a4f)}.ikconf{background:var(--warnbg);color:var(--warn);border-radius:8px;padding:10px 14px;margin:0 0 12px}.ikconf p{margin:2px 0 8px}.ikconfrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:4px 0}.ikconfrow span{flex:1 1 280px;color:var(--ink)}.ctbox{border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:10px 0 6px;background:var(--card)}.cthead{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.ctbox .hint{margin:6px 0}.ctmiss{font-size:14px;background:var(--warnbg);color:var(--warn);border-radius:6px;padding:8px 12px}.ctmiss a{color:inherit}.ctok{color:var(--teald);font-weight:700;margin:6px 0 0}
 .splitln{display:block;white-space:nowrap}.splitln small{color:var(--muted);font-size:.8em;margin-left:2px}
@@ -608,9 +612,8 @@ dl.ovkv{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));g
    <span class="cn-legend"><button class="day c-x1" type="button" tabindex="-1">A+1</button> <button class="day c-xlm1" type="button" tabindex="-1">LM+1</button> <button class="day c-x2" type="button" tabindex="-1">A+2</button> <button class="day c-xlm2" type="button" tabindex="-1">LM+2</button> aankomst, 1 of 2 nachten na boeking blokkeren (schoonmaaknacht)</span>
   </div>
   <div id="types" class="seasons"></div>
+  <div id="types2" class="types2" hidden></div>
   <div class="tools" style="margin-top:14px">
-   <button class="btn green small" type="button" data-add="winter">Wintertarief toevoegen</button>
-   <button class="btn green small" type="button" data-add="zomer">Zomertarief toevoegen</button>
    <button class="btn green small" type="button" data-add="" style="display:none">Tarief toevoegen</button>
   </div>
  </section>
@@ -1354,6 +1357,16 @@ dl.ovkv{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));g
     'Start': ['Start', 'Start'],
     'Exporteren': ['Export', 'Exportieren'],
     'Taal van het contract': ['Language of the contract', 'Sprache des Vertrags'],
+    'Land kiezen': ['Choose a country', 'Land wählen'],
+    'De huurprijzen van woning 2 vul je in bij stap 4, Seizoensinstellingen bepalen, onder de seizoenen van woning 1.': ['You enter the rental prices of house 2 in step 4, Set season settings, below the seasons of house 1.', 'Die Mietpreise von Objekt 2 trägst du in Schritt 4, Saisoneinstellungen festlegen, unter den Saisons von Objekt 1 ein.'],
+    'Prijzen instellen als': ['Set prices as', 'Preise festlegen als'],
+    'Percentage van woning 1': ['Percentage of house 1', 'Prozentsatz von Objekt 1'],
+    'van woning 1': ['of house 1', 'von Objekt 1'],
+    'Percentage van de prijs van woning 1': ['Percentage of the price of house 1', 'Prozentsatz des Preises von Objekt 1'],
+    'Alle prijzen zijn {p}% van de prijs van woning 1 en rekenen mee als je de prijzen van woning 1 wijzigt. Typ een prijs om die te overschrijven; maak het percentage leeg om de percentages van de seizoenen te gebruiken.': ['All prices are {p}% of the price of house 1 and follow when you change the prices of house 1. Type a price to override it; clear the percentage to use the percentages of the seasons.', 'Alle Preise sind {p}% des Preises von Objekt 1 und ändern sich mit, wenn du die Preise von Objekt 1 änderst. Gib einen Preis ein, um ihn zu überschreiben; leere den Prozentsatz, um die Prozentsätze der Saisons zu verwenden.'],
+    'Vul eerst de prijzen van woning 1 in. Vul een percentage in om alle prijzen van woning 2 daarvan af te leiden, of typ per seizoen een prijs. Grijze prijzen zijn berekend met de percentages van de seizoenen (vanaf de prijs van het basisseizoen).': ['First enter the prices of house 1. Enter a percentage to derive all prices of house 2 from them, or type a price per season. Grey prices are computed with the percentages of the seasons (from the price of the base season).', 'Trage zuerst die Preise von Objekt 1 ein. Gib einen Prozentsatz ein, um alle Preise von Objekt 2 davon abzuleiten, oder gib pro Saison einen Preis ein. Graue Preise sind mit den Prozentsätzen der Saisons berechnet (ab dem Preis der Basissaison).'],
+    'Prijzen van woning 2 ingesteld op {p}% van woning 1.': ['Prices of house 2 set to {p}% of house 1.', 'Preise von Objekt 2 auf {p}% von Objekt 1 festgelegt.'],
+    'Eigen prijzen zijn vervangen.': ['Own prices have been replaced.', 'Eigene Preise wurden ersetzt.'],
     'Elke week loopt van zaterdag tot zaterdag (aankomst tot vertrek).': ['Every week runs from Saturday to Saturday (arrival to departure).', 'Jede Woche läuft von Samstag bis Samstag (Anreise bis Abreise).'],
     'Uitzondering: Kerst en Oud en Nieuw 2027/28 lopen van zondag tot zondag (19-12-2027 tot 09-01-2028).': ['Exception: Christmas and New Year 2027/28 run from Sunday to Sunday (19-12-2027 to 09-01-2028).', 'Ausnahme: Weihnachten und Silvester 2027/28 laufen von Sonntag bis Sonntag (19.12.2027 bis 09.01.2028).'],
     'Taal van de omzetprognose': ['Language of the revenue forecast', 'Sprache der Umsatzprognose'],
@@ -3909,6 +3922,7 @@ function renderTypes() {
     list.forEach(({t, i}) => html.push(typeHtml(t, i, flat, unit, count[t.code] || 0)));
   });
   $('#types').innerHTML = splitNote() + html.join('');
+  renderTypes2();
 }
 function typeHtml(t, i, flat, unit, nBlocks) {
   const noType = !hasType(), R = t.rules, pr = E.periodPrices(cfg, {priceTemplate: t.code}), own = !isBlank(t.margin), sp = isBlank(t.price) ? null : splitPrices(t);
@@ -5194,7 +5208,7 @@ const intakeDefault = () => ({
     pool: false, poolPrivate: false, poolShared: false, poolHeated: false, sauna: false, wellness: false, parking: false, parkingCount: null},
   // second house on the same contract (Edward, 22 dec 2026): own code, name, properties and prices; seasons and rules as house 1
   acc2: {on: false, code: '', name: '', kind: '', m2: null, persons: null, babies: null, bedrooms: null, bathrooms: null, stars: null, petsAllowed: '', petsMax: null,
-    pool: false, poolPrivate: false, poolShared: false, poolHeated: false, parking: false, parkingCount: null, cleaning: null, prices: {}},
+    pool: false, poolPrivate: false, poolShared: false, poolHeated: false, parking: false, parkingCount: null, cleaning: null, prices: {}, pct1: null},
   keys: {where: '', other: '', safe: false, safeCode: '', inform: '', caretaker: false, ct: {...ikPerson(), city2: ''}},
   contract: {representedBy: '', startDate: '', arrFrom: '16:00', arrTo: '18:00', depFrom: '08:00', depTo: '10:00', extra: '', vfyPlace: '', vfyDate: '', ownerPlace: '', ownerDate: ''},
   costs: Object.fromEntries(IK_COSTS.map(r => [r[0], {mode: '', pay: '', price: null, unit: r[6][0], ...(r[0] === 'cot' ? {variant: 'incl'} : {})}])),
@@ -5307,6 +5321,33 @@ function ikBankRows(base, who, req) {
 // owner and caretaker in a logical order: who, where, how to reach, bank and tax
 // two fixed columns (Edward, 22 dec 2026): left who (name, birth, ID, languages), right where and how to reach (address top right)
 const IK_IDKINDS = [['passport', 'Paspoort'], ['idcard', 'ID-kaart'], ['license', 'Rijbewijs']];
+// country fields (Edward, 29 dec 2026): a list of countries instead of free text. The value is the ISO code (NL, DE, …);
+// the name follows the screen language, and on the contract the contract's language. An old free text stays as it was.
+const IK_COUNTRIES = 'AD AE AF AG AL AM AO AR AT AU AZ BA BB BD BE BF BG BH BI BJ BN BO BR BS BT BW BY BZ CA CD CF CG CH CI CL CM CN CO CR CU CV CY CZ DE DJ DK DM DO DZ EC EE EG ER ES ET FI FJ FM FR GA GB GD GE GH GM GN GQ GR GT GW GY HN HR HT HU ID IE IL IN IQ IR IS IT JM JO JP KE KG KH KI KM KN KP KR KW KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MG MH MK ML MM MN MR MT MU MV MW MX MY MZ NA NE NG NI NL NO NP NR NZ OM PA PE PG PH PK PL PS PT PW PY QA RO RS RU RW SA SB SC SD SE SG SI SK SL SM SN SO SR SS ST SV SY SZ TD TG TH TJ TL TM TN TO TR TT TV TW TZ UA UG US UY UZ VA VC VE VN VU WS XK YE ZA ZM ZW'.split(' ');
+const IK_COUNTRY_TOP = ['NL', 'BE', 'DE', 'AT', 'FR', 'CH', 'LU', 'GB', 'IT', 'ES', 'DK'];
+const IK_LOC = {nl: 'nl-NL', en: 'en-GB', de: 'de-DE', fr: 'fr-FR'};
+const ikDN = {};
+function ikCountryName(v, lang) {
+  if (isBlank(v) || !IK_COUNTRIES.includes(v)) return v || '';
+  const l = lang || I18N.lang();
+  try { ikDN[l] = ikDN[l] || new Intl.DisplayNames([IK_LOC[l] || 'nl-NL'], {type: 'region'}); return v === 'XK' ? ({nl: 'Kosovo', en: 'Kosovo', de: 'Kosovo', fr: 'Kosovo'}[l]) : ikDN[l].of(v); } catch (e) { return v; }
+}
+// an old free text ("Nederland", "Österreich", "France") → its code, when it is the name of a country in NL, EN, DE or FR
+function ikCountryCode(v) {
+  if (isBlank(v) || IK_COUNTRIES.includes(v)) return v;
+  const k = String(v).trim().toLowerCase(); if (!k) return v;
+  for (const l of ['nl', 'en', 'de', 'fr']) for (const c of IK_COUNTRIES) if (String(ikCountryName(c, l)).toLowerCase() === k) return c;
+  const alias = {holland: 'NL', 'the netherlands': 'NL', 'deutschland': 'DE', 'oostenrijk': 'AT', 'österreich': 'AT', 'osterreich': 'AT', 'engeland': 'GB', 'uk': 'GB', 'england': 'GB', 'usa': 'US', 'zwitserland': 'CH', 'schweiz': 'CH'}[k];
+  return alias || v;
+}
+function ikCountrySel(p, lab) {
+  const v = ikGet(p) || '', coll = (a, b) => a.localeCompare(b, IK_LOC[I18N.lang()] || 'nl-NL');
+  const top = IK_COUNTRY_TOP.map(c => [c, ikCountryName(c)]), rest = IK_COUNTRIES.filter(c => !IK_COUNTRY_TOP.includes(c)).map(c => [c, ikCountryName(c)]).sort((a, b) => coll(a[1], b[1]));
+  const o = ([c, n]) => `<option value="${c}"${c === v ? ' selected' : ''}>${esc(n)}</option>`;
+  return `<select class="ikcountry" data-ik="${p}" aria-label="${esc(lab)}"><option value="">${esc(T('Land kiezen'))}</option>` +
+    (v && !IK_COUNTRIES.includes(v) ? `<option value="${esc(v)}" selected>${esc(v)}</option>` : '') +
+    top.map(o).join('') + `<option disabled>──────────</option>` + rest.map(o).join('') + `</select>`;
+}
 function ikPersonRows(base, own, numLab) {
   const req = !!own;
   const left = ikF(base + '.number', numLab) + ikRow(T('Aanhef'), ikTitle(base + '.title'), req) + ikF(base + '.name', T('Voornaam'), {req}) + ikF(base + '.surname', T('Naam'), {req}) +
@@ -5316,7 +5357,7 @@ function ikPersonRows(base, own, numLab) {
     (own ? '' : ikBankRows(base, T('beheerder'), false));
   const right = ikRow(T('Straat / huisnummer'), `<span class="pgduo ikstreet">${ikIn(base + '.address', T('Straat'), {ph: T('Straat')})}${ikIn(base + '.houseNo', T('Huisnummer'), {ph: T('Nr.')})}</span>`, req) +
     ikF(base + '.po', T('Postcode'), {req}) +
-    ikRow(T('Plaats / Land'), `<span class="pgduo">${ikIn(base + '.city', T('Plaats'), {ph: T('Plaats')})}${ikIn(base + '.country', T('Land'), {ph: T('Land')})}</span>`, req) +
+    ikRow(T('Plaats / Land'), `<span class="pgduo">${ikIn(base + '.city', T('Plaats'), {ph: T('Plaats')})}${ikCountrySel(base + '.country', T('Land'))}</span>`, req) +
     ikRow(T('Telefoonnummer 1'), `<span class="ikphone">${ikIn(base + '.phone1', T('Telefoonnummer 1'), {mode: 'tel'})}${ikChk(base + '.phone1Mobile', T('Mobiel'))}</span>`, req) +
     ikRow(T('Telefoonnummer 2'), `<span class="ikphone">${ikIn(base + '.phone2', T('Telefoonnummer 2'), {mode: 'tel'})}${ikChk(base + '.phone2Mobile', T('Mobiel'))}</span>`) +
     ikF(base + '.email', T('E-mail'), {req, mode: 'email'}) + (own ? ikF(base + '.website', T('Eigen website')) : ikYN(base + '.vat', T('BTW-plichtig')) + ikF(base + '.vatNumber', T('BTW-nummer')));
@@ -5341,7 +5382,7 @@ function ikGpsParse(v) {
   return Math.abs(lat) <= 90 && Math.abs(lon) <= 180 ? {lat, lon} : null;
 }
 const ikGpsTxt = g => `${g.lat.toFixed(6)}, ${g.lon.toFixed(6)}`;
-const ikGpsQuery = A => [A.address, [A.po, A.city].filter(Boolean).join(' '), A.country].filter(Boolean).join(', ');
+const ikGpsQuery = A => [A.address, [A.po, A.city].filter(Boolean).join(' '), ikCountryName(A.country, 'en')].filter(Boolean).join(', ');
 let ikGpsHits = [];
 function ikGpsRows(A) {
   const g = ikGpsParse(A.gps);
@@ -5430,7 +5471,7 @@ function renderIntake() {
     `</div>`;
   if ($('#ikAcc')) $('#ikAcc').innerHTML = `<div class="pgform">` +
     ikPanel(T('Adresgegevens'), `<div class="ikcols">` + `<div>` + ikF('acc.name', T('Naam accommodatie'), {req: 1}) + ikF('acc.address', T('Straat, huisnummer'), {req: 1}) + ikF('acc.po', T('Postcode'), {req: 1}) +
-      ikF('acc.city', T('Plaats'), {req: 1}) + ikF('acc.country', T('Land'), {req: 1}) + `</div><div>` + ikGpsRows(A) + ikCadRows(A) +
+      ikF('acc.city', T('Plaats'), {req: 1}) + ikRow(T('Land'), ikCountrySel('acc.country', T('Land')), 1) + `</div><div>` + ikGpsRows(A) + ikCadRows(A) +
       ikRow(T('Energielabel'), ikSel('acc.energy', T('Energielabel'), [['', T('Optie kiezen')], ...'ABCDEFG'.split('').map(x => [x, x]), ['na', T('n.v.t.')]])) +
       ikRow(T('Bestemming'), ikSel('acc.designation', T('Bestemming'), [['', T('Optie kiezen')], ['No', T('Hoofdverblijf')], ['Yes', T('Toeristisch verblijf')]])) + `</div></div>`, 'ikwide') +
     ikPanel(T('Woning'), ikRow(T('Accommodatiecode'), `<output>${esc(cfg.accommodationCode || '–')}</output><small class="pgsmall">${T('Bovenaan in te vullen, geldt ook voor de Ares-export.')}</small>`, 1) +
@@ -5455,6 +5496,8 @@ function renderIntake() {
 function ik2Price(code, seen = {}) {
   const typed = INTAKE.acc2.prices[code]; if (!isBlank(typed) && isFinite(+typed)) return +typed;
   const t = (cfg.templates || []).find(x => !x.parent && x.code === code); if (!t || seen[code]) return null; seen[code] = 1;
+  const k = INTAKE.acc2.pct1; // "Prijzen instellen als X% van woning 1" (Edward, 29 dec 2026)
+  if (!isBlank(k) && isFinite(+k)) return isBlank(t.price) || !isFinite(+t.price) ? null : Math.round(+t.price * +k / 100);
   const ref = pctRef(t); if (!ref || ref === t) return null;
   const pct = ik2PctOf(t);
   const rp = ik2Price(ref.code, seen); return rp === null || pct === null || !isFinite(pct) ? null : Math.round(rp * pct / 100);
@@ -5462,17 +5505,37 @@ function ik2Price(code, seen = {}) {
 // the percentage shown behind a price of house 2: the base seasons (anchor, Zomer Top Plus) always 100%;
 // other seasons: their share of the price of the season they refer to (also for a typed price)
 const ik2PctOf = t => { const ref = pctRef(t); if (!ref || ref === t) return null; return !isBlank(t.pct) ? +t.pct : !isBlank(t.price) && +ref.price > 0 ? +t.price / +ref.price * 100 : pctDefault(cfg, t); };
-const ik2PctShow = t => { const a = pctAnchor(); if (!a || pctIsBase(t, a)) return a ? '(100%)' : '';
+const ik2PctShow = t => { const k = INTAKE.acc2.pct1;
+  if (!isBlank(k) && isFinite(+k)) { const me = ik2Price(t.code), p1 = isBlank(t.price) ? null : +t.price, pc = !isBlank(INTAKE.acc2.prices[t.code]) && me !== null && p1 ? me / p1 * 100 : +k; return `(${nl(Math.round(pc * 10) / 10)}%)`; }
+  const a = pctAnchor(); if (!a || pctIsBase(t, a)) return a ? '(100%)' : '';
   const ref = pctRef(t), typed = !isBlank(INTAKE.acc2.prices[t.code]), me = ik2Price(t.code), rp = ref ? ik2Price(ref.code) : null;
   const pct = typed && me !== null && rp ? me / rp * 100 : ik2PctOf(t); // a typed price shows its real share, otherwise the percentage of step 4
   return pct === null || !isFinite(pct) ? '' : `(${nl(Math.round(pct * 10) / 10)}%)`; };
 const ik2Pct = t => { const ref = pctRef(t); if (!ref || ref === t) return ''; const pct = !isBlank(t.pct) ? +t.pct : !isBlank(t.price) && +ref.price > 0 ? +t.price / +ref.price * 100 : pctDefault(cfg, t);
   return pct === null || !isFinite(pct) ? '' : `${nl(Math.round(pct * 100) / 100)}% ${T('van')} ${tx(ref.name) || ref.code}`; };
+// house 2 in step 4 (Edward, 29 dec 2026): below the seasons of house 1, only when there is a house 2; on top the choice
+// "Prijzen instellen als X% van woning 1"; per season the price (grey = computed, typed = own price) and its percentage
+function renderTypes2() {
+  const box = $('#types2'); if (!box) return;
+  const A2 = INTAKE.acc2; if (!A2.on || isNL()) { box.innerHTML = ''; box.hidden = true; return; }
+  const rows = ikSeasonRows(), unit = cfg.priceUnit === 'night' ? T('per nacht') : T('per week'), b = 'acc2.', k = A2.pct1;
+  const pctOn = !isBlank(k) && isFinite(+k);
+  const top = `<div class="pgrow ik2all"><span class="pglab">${T('Prijzen instellen als')}</span><div class="pgctl"><span class="ik2allin">${ikIn(b + 'pct1', T('Percentage van woning 1'), {num: 1, unit: '%', ph: '–'})}<span>${T('van woning 1')}</span></span></div></div>` +
+    `<p class="hint pgnote">${pctOn ? T('Alle prijzen zijn {p}% van de prijs van woning 1 en rekenen mee als je de prijzen van woning 1 wijzigt. Typ een prijs om die te overschrijven; maak het percentage leeg om de percentages van de seizoenen te gebruiken.', {p: nl(+k)})
+      : T('Vul eerst de prijzen van woning 1 in. Vul een percentage in om alle prijzen van woning 2 daarvan af te leiden, of typ per seizoen een prijs. Grijze prijzen zijn berekend met de percentages van de seizoenen (vanaf de prijs van het basisseizoen).')}</p>`;
+  const list = rows.length ? rows.map(r => { const typed = !isBlank(A2.prices[r.t.code]), auto = (() => { const x = A2.prices[r.t.code]; A2.prices[r.t.code] = ''; const v = ik2Price(r.t.code); A2.prices[r.t.code] = x; return v; })();
+      return ikRow((seasonOf(r.t) ? badge(seasonOf(r.t)) + ' ' : '') + esc(r.name) + (r.price === null ? '' : ` <small class="ik2p1">${T('woning 1')}: ${eur(r.price)}</small>`),
+        `<span class="ik2price">${ikIn(`${b}prices.${r.t.code}`, r.name, {num: 1, unit: '€', ph: auto === null ? '' : nl(auto)})}<span class="ik2pct" title="${esc(typed ? T('Eigen prijs; maak leeg voor de berekende prijs.') : pctOn ? T('Percentage van de prijs van woning 1') : T('Berekend met de percentages van stap 4'))}">${ik2PctShow(r.t)}</span></span>`); }).join('')
+    : `<p class="hint">${T('Kies eerst een template met seizoenen.')}</p>`;
+  box.hidden = false;
+  if (box.contains(document.activeElement)) { const f = document.activeElement.dataset.ik; renderTypes2.focus = f; document.activeElement.blur(); } // no blur during the rewrite
+  box.innerHTML = ikPanel(`${T('Woning 2')}${A2.code || A2.name ? ' · ' + esc([A2.code, A2.name].filter(Boolean).join(' – ')) : ''} <span class="ik2unit">${cfg.agreement === 'bemiddeling' ? T('Verhuurprijs') : T('Huurprijs')} ${unit}</span>`,
+    top + `<div class="ik2list">${list}</div>`, 'ikwide');
+}
 function ikHouse2Panel() {
   const A2 = INTAKE.acc2, b = 'acc2.';
   let html = ikRow(T('Tweede woning op dit contract'), ikChk(b + 'on', T('Ja'), 1));
   if (A2.on) {
-    const rows = ikSeasonRows(), unit = cfg.priceUnit === 'night' ? T('per nacht') : T('per week');
     html += `<div class="ikcols"><div>` + ikF(b + 'code', T('Accommodatiecode'), {req: 1, ph: 'AT.1234.02'}) + ikF(b + 'name', T('Naam woning'), {req: 1}) +
       ikRow(T('Vakantiehuis / appartement'), ikSel(b + 'kind', T('Vakantiehuis / appartement'), [['', T('Optie kiezen')], ['house', T('Vakantiehuis')], ['apartment', T('Appartement')]]), 1) +
       ikF(b + 'm2', T('Woonoppervlakte'), {num: 1, unit: 'm²', req: 1, ph: '20–1000'}) + ikF(b + 'persons', T('Max. aantal personen'), {num: 1, req: 1, ph: '1–50'}) +
@@ -5480,12 +5543,7 @@ function ikHouse2Panel() {
       ikF(b + 'stars', T('Sterren'), {num: 1, ph: '1–5'}) + ikYN(b + 'petsAllowed', T('Huisdieren toegestaan'), 0, 1) + (A2.petsAllowed === 'Yes' ? ikF(b + 'petsMax', T('Max. aantal huisdieren'), {num: 1, ph: '1–5'}) : '') +
       ikRow(T('Zwembad'), ikChk(b + 'pool', T('Ja'), 1)) + (A2.pool ? ikRow('', ikChk(b + 'poolPrivate', T('Privé')) + ikChk(b + 'poolShared', T('Gedeeld')) + ikChk(b + 'poolHeated', T('Verwarmd'))) : '') +
       ikRow(T('Parkeerplaatsen'), ikChk(b + 'parking', T('Ja'), 1)) + (A2.parking ? ikF(b + 'parkingCount', T('Aantal parkeerplaatsen'), {num: 1, ph: '1–20'}) : '') +
-      `</div><div><h4 class="ikh4">${cfg.agreement === 'bemiddeling' ? T('Verhuurprijs') : T('Huurprijs')} ${unit}</h4>` +
-      (rows.length ? rows.map(r => { const typed = !isBlank(A2.prices[r.t.code]), auto = (() => { const x = A2.prices[r.t.code]; A2.prices[r.t.code] = ''; const v = ik2Price(r.t.code); A2.prices[r.t.code] = x; return v; })();
-        return ikRow(r.name + (seasonOf(r.t) ? ` (${T(seasonOf(r.t) === 'winter' ? 'winter' : 'zomer')})` : ''),
-          `<span class="ik2price">${ikIn(`${b}prices.${r.t.code}`, r.name, {num: 1, unit: '€', ph: auto === null ? '' : nl(auto)})}<span class="ik2pct" title="${esc(typed ? T('Eigen prijs; maak leeg voor de berekende prijs.') : T('Berekend met de percentages van stap 4'))}">${ik2PctShow(r.t)}</span></span>`, 1); }).join('') : `<p class="hint">${T('Kies eerst een template met seizoenen.')}</p>`) +
-
-      `<p class="hint pgnote">${T('Seizoenen, aankomst- en vertrekregels en minimaal verblijf zijn gelijk aan woning 1. Grijze prijzen zijn berekend met de percentages van stap 4 (vanaf de prijs van het basisseizoen); typ een prijs om die te overschrijven.')}</p></div></div>`;
+      `</div><div><p class="hint pgnote">${T('De huurprijzen van woning 2 vul je in bij stap 4, Seizoensinstellingen bepalen, onder de seizoenen van woning 1.')}</p></div></div>`;
   }
   return ikPanel(T('Woning 2'), html, 'ikwide');
 }
@@ -5574,11 +5632,13 @@ document.addEventListener('change', e => {
   if (p === 'acc.parkingCount' && v !== null) v = Math.min(99, Math.max(1, Math.round(v)));
   if (INTAKE.status === 'final' && INTAKE.contractMadeAt && !ikWarned && (ikWarned = true) && !confirm(T('Het contract is al gemaakt. Wijziging doorvoeren? Maak daarna het contract opnieuw.'))) { renderIntake(); return; }
   ikSet(p, v);
+  if (p === 'acc2.pct1') { const had = Object.values(INTAKE.acc2.prices).some(x => !isBlank(x)); INTAKE.acc2.prices = {};
+    if (v !== null) toast(T('Prijzen van woning 2 ingesteld op {p}% van woning 1.', {p: nl(v)}) + (had ? ' ' + T('Eigen prijzen zijn vervangen.') : '')); }
   const moved = syncProg(before);
   if (moved.length && !ikToasted) ikToasted = true, toast(T('Omzetprognose bijgewerkt: {list}.', {list: moved.map(k => T(IK_PROG_LABEL[k] || k)).join(', ')}));
-  ikAfter(!!el.dataset.rerender || moved.length > 0 || /^costs\.mobility|^payOther|^acc2\.prices|^costs\.cleaning/.test(p));
+  ikAfter(!!el.dataset.rerender || moved.length > 0 || /^costs\.mobility|^payOther|^acc2\.prices|^acc2\.pct1|^costs\.cleaning/.test(p));
 });
-function ikAfter(rerender) { if (rerender) renderIntake(); else renderContractBox(); renderProg(); decorateProg(); }
+function ikAfter(rerender) { if (rerender) renderIntake(); else renderContractBox(); renderTypes2(); renderProg(); decorateProg(); }
 // BSN: 9 digits (8 with a leading zero added), elfproef: 9×d1 + 8×d2 + … + 2×d8 − d9 is divisible by 11
 function bsnOk(s) { s = String(s).padStart(9, '0'); if (!/^\d{9}$/.test(s) || /^0+$/.test(s)) return false; let t = 0; for (let i = 0; i < 8; i++) t += (9 - i) * +s[i]; return (t - +s[8]) % 11 === 0; }
 function ibanOk(s) { if (!/^[A-Z]{2}\d{2}[A-Z0-9]{8,30}$/.test(s)) return false; const r = (s.slice(4) + s.slice(0, 4)).replace(/[A-Z]/g, c => c.charCodeAt(0) - 55); let m = 0; for (const ch of r) m = (m * 10 + +ch) % 97; return m === 1; }
@@ -5603,7 +5663,7 @@ function ikMissing() {
   const A2 = INTAKE.acc2;
   if (A2.on) { [['code', 'Woning 2: accommodatiecode'], ['name', 'Woning 2: naam'], ['kind', 'Woning 2: vakantiehuis / appartement'], ['m2', 'Woning 2: woonoppervlakte'], ['persons', 'Woning 2: max. aantal personen'],
       ['bedrooms', 'Woning 2: slaapkamers'], ['bathrooms', 'Woning 2: badkamers']].forEach(([k, l]) => { if (isBlank(A2[k])) m.push([l, 's-accommodatie']); });
-    ikSeasonRows().forEach(r => { if (ik2Price(r.t.code) === null) m.push([`Woning 2: prijs ${r.name}`, 's-accommodatie']); });
+    ikSeasonRows().forEach(r => { if (ik2Price(r.t.code) === null) m.push([`Woning 2: prijs ${r.name}`, 's-tarieven']); });
     if (INTAKE.costs.cleaning.mode === 'excl' && isBlank(A2.cleaning)) m.push(['Schoonmaak woning 2', 's-kosten']); }
   if (!isNL() && !cfg.agreement) m.push(['Type contract', 's-contract']);
   return m;
@@ -5654,6 +5714,8 @@ function ikMigrate(i) {
   if (i.owner && i.owner.bsn && !i.owner.dutch) i.owner.dutch = 'Yes';
   // "Plaats / Land" was one field: split it into place and country (Edward, 22 dec 2026)
   [i.owner, i.keys && i.keys.ct].forEach(P => { if (P && P.city && !P.country && / ?\/ ?/.test(P.city)) { const [c, ...l] = P.city.split('/'); P.city = c.trim(); P.country = l.join('/').trim(); } });
+  // country was free text: the code when the text is a country name (Edward, 29 dec 2026)
+  [i.owner, i.acc, i.keys && i.keys.ct].forEach(P => { if (P && P.country) P.country = ikCountryCode(P.country); });
   // ID type + number was one free field; street and house number were one field (Edward, 22 dec 2026)
   if (i.owner && i.owner.idType && !i.owner.idNumber && !i.owner.idKind) { const m = /^\s*(paspoort|passport|reisepass|pass|id[- ]?kaart|identiteitskaart|personalausweis|ausweis|rijbewijs|f(?:ü|ue)hrerschein)\b[\s:.,-]*(.*)$/i.exec(i.owner.idType);
     if (m) { const w = m[1].toLowerCase(); i.owner.idKind = /^(rij|f)/.test(w) ? 'license' : /^(pas|reise)/.test(w) ? 'passport' : 'idcard'; i.owner.idNumber = m[2].trim(); } else i.owner.idNumber = i.owner.idType.trim(); i.owner.idType = ''; }
@@ -5751,11 +5813,11 @@ function contractValues() { // field name -> value: string = text, true/false = 
     txt(pre + '_phone1', P.phone1); box(pre + '_phone1_mobile', P.phone1Mobile); txt(pre + '_phone2', P.phone2); box(pre + '_phone2_mobile', P.phone2Mobile);
     txt(pre + '_email', P.email); (P.langs || []).forEach(l => box(`${pre}_language_${l}`, true));
   };
-  person('homeowner', O); txt('homeowner_number', O.number); txt('homeowner_city_country', [O.city, O.country].filter(Boolean).join(' / '));
+  person('homeowner', O); txt('homeowner_number', O.number); txt('homeowner_city_country', [O.city, ikCountryName(O.country, CT_LANG)].filter(Boolean).join(' / '));
   if (O.dutch === 'Yes') txt('homeowner_bsn', O.bsn); // own BSN field on contract v4 (DAC7)
   txt('homeowner_id', [ct((IK_IDKINDS.find(x => x[0] === O.idKind) || [])[1]), O.idNumber].filter(Boolean).join(' ')); txt('homeowner_coc', O.coc); txt('homeowner_dob', [ikDMY(O.dob), O.birthPlace].filter(Boolean).join(' ' + ct('te') + ' ')); txt('homeowner_website', O.website);
   opt('homeowner_legalowner', O.legalOwner); txt('homeowner_legalowner_fiscalno', O.fiscalNo); opt('homeowner_rentallicense', O.license); txt('homeowner_rentallicense_number', O.licenseNo);
-  txt('accommodation_name', A.name); txt('accommodation_address', A.address); txt('accommodation_po_city', [A.po, A.city].filter(Boolean).join(' ')); txt('accommodation_country', A.country);
+  txt('accommodation_name', A.name); txt('accommodation_address', A.address); txt('accommodation_po_city', [A.po, A.city].filter(Boolean).join(' ')); txt('accommodation_country', ikCountryName(A.country, CT_LANG));
   txt('accommodation_cadaster', A.cadaster); txt('accommodation_gps', A.gps); if (A.energy) box('accommodation_energielabel_' + (A.energy === 'na' ? 'nvt' : A.energy), true);
   opt('homeowner_designation', A.designation);
   // the houses (two blocks): code, name in the title, properties; Zwembad and Parkeerplaatsen under Badkamers
@@ -5771,7 +5833,7 @@ function contractValues() { // field name -> value: string = text, true/false = 
   if (I.acc2.on) house(2, I.acc2, I.acc2.code);
   if (K.where) box('key_address_' + K.where, true); if (K.where === 'other') txt('key_address_othervalue', K.other);
   box('key_safe_yes', K.safe); if (K.safe) txt('key_safe_code', K.safeCode); opt('inform_homeowner', K.inform);
-  if (K.caretaker) { person('caretaker', K.ct); txt('caretaker_number', K.ct.number); txt('caretaker_city_country_ln1', [K.ct.city, K.ct.country].filter(Boolean).join(' / ')); }
+  if (K.caretaker) { person('caretaker', K.ct); txt('caretaker_number', K.ct.number); txt('caretaker_city_country_ln1', [K.ct.city, ikCountryName(K.ct.country, CT_LANG)].filter(Boolean).join(' / ')); }
   // seasons (contract v5, Edward 22 dec 2026): one house, 12 rows without letters or codes (rows 9–12 are the fields
   // *_a…d_col2 of the template); the number of seasons above the names; the price label follows the agreement
   const rows = ikSeasonRows(), DAYK = ['su', 'mo', 'tu', 'we', 'th', 'fr', 'sa'], IK_SEASON_ROWS = 12; v.__lm = []; v.__groups = [];
